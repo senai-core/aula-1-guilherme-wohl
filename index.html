@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Neon Forge AI</title>
+    <meta
+      name="description"
+      content="A cinematic AI studio landing page with immersive animation, pure HTML, CSS and JavaScript."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow-a" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow-b" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#top">NEON FORGE</a>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">MENU</button>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#capabilities" data-nav-target="capabilities">Capabilities</a>
+        <a href="#process" data-nav-target="process">Process</a>
+        <a href="#showcase" data-nav-target="showcase">Showcase</a>
+        <a href="#contact" data-nav-target="contact">Contact</a>
+      </nav>
+      <div class="scroll-progress" aria-hidden="true"><span></span></div>
+    </header>
+
+    <main id="top">
+      <section class="hero section" id="hero">
+        <div class="hero-orb orb-a" data-animate="parallax" data-speed="0.2"></div>
+        <div class="hero-orb orb-b" data-animate="parallax" data-speed="-0.14"></div>
+        <div class="hero-grid" data-animate="parallax" data-speed="0.08"></div>
+
+        <p class="kicker reveal" data-animate="reveal" data-delay="0">Cinematic Intelligence Studio</p>
+        <h1 class="hero-title">
+          <span class="reveal" data-animate="reveal" data-delay="120">Build Systems</span>
+          <span class="reveal" data-animate="reveal" data-delay="260">That Feel Alive</span>
+        </h1>
+        <p class="hero-copy reveal" data-animate="reveal" data-delay="420">
+          We design AI experiences that move with users: reactive interfaces, fluid automation, and product stories that
+          pull people in.
+        </p>
+        <div class="hero-actions reveal" data-animate="reveal" data-delay="560">
+          <a class="btn btn-primary magnetic" href="#showcase">View Work</a>
+          <a class="btn btn-ghost" href="#capabilities">Explore Stack</a>
+        </div>
+      </section>
+
+      <section class="section capabilities" id="capabilities">
+        <div class="section-head">
+          <p class="kicker reveal" data-animate="reveal">Core Capabilities</p>
+          <h2 class="reveal" data-animate="reveal" data-delay="120">Faster products, deeper interaction</h2>
+        </div>
+        <div class="cards" data-animate="stagger">
+          <article class="card reveal tilt-card" data-animate="reveal" data-delay="0">
+            <h3>Generative Workflows</h3>
+            <p>Automations that transform long pipelines into guided, adaptive experiences.</p>
+          </article>
+          <article class="card reveal tilt-card" data-animate="reveal" data-delay="120">
+            <h3>Realtime Interfaces</h3>
+            <p>Streaming, contextual UIs with response loops tuned for clarity and speed.</p>
+          </article>
+          <article class="card reveal tilt-card" data-animate="reveal" data-delay="240">
+            <h3>Brand Motion Systems</h3>
+            <p>A complete animation language from landing pages to production dashboards.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section process" id="process">
+        <div class="section-head">
+          <p class="kicker reveal" data-animate="reveal">How We Build</p>
+          <h2 class="reveal" data-animate="reveal" data-delay="120">From idea to launch in four pulses</h2>
+        </div>
+        <div class="timeline">
+          <article class="step reveal" data-animate="reveal">
+            <span>01</span>
+            <h3>Map the Signal</h3>
+            <p>Define user behavior, moments of friction, and business intent in one model.</p>
+          </article>
+          <article class="step reveal" data-animate="reveal" data-delay="120">
+            <span>02</span>
+            <h3>Prototype Motion</h3>
+            <p>Convert static screens into responsive, animated interaction systems.</p>
+          </article>
+          <article class="step reveal" data-animate="reveal" data-delay="240">
+            <span>03</span>
+            <h3>Train and Tune</h3>
+            <p>Shape prompts, rules, and toolchains into reliable, explainable behavior.</p>
+          </article>
+          <article class="step reveal" data-animate="reveal" data-delay="360">
+            <span>04</span>
+            <h3>Ship and Iterate</h3>
+            <p>Launch with telemetry and continuously evolve product responses.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section showcase" id="showcase">
+        <div class="section-head">
+          <p class="kicker reveal" data-animate="reveal">Live Outcomes</p>
+          <h2 class="reveal" data-animate="reveal" data-delay="120">Performance, velocity, trust</h2>
+        </div>
+        <div class="stats">
+          <div class="stat reveal" data-animate="reveal">
+            <strong data-animate="counter" data-value="93" data-suffix="%">0</strong>
+            <p>Automation accuracy</p>
+          </div>
+          <div class="stat reveal" data-animate="reveal" data-delay="120">
+            <strong data-animate="counter" data-value="38">0</strong>
+            <p>Weeks to MVP</p>
+          </div>
+          <div class="stat reveal" data-animate="reveal" data-delay="240">
+            <strong data-animate="counter" data-value="4" data-suffix="x">0</strong>
+            <p>x faster delivery</p>
+          </div>
+        </div>
+        <div class="showcase-grid">
+          <article class="showcase-item reveal" data-animate="reveal" data-delay="0" data-animate-parallax data-speed="0.1">
+            <h3>Atlas CoPilot</h3>
+            <p>Assistive command center for operations teams.</p>
+          </article>
+          <article class="showcase-item reveal" data-animate="reveal" data-delay="120" data-animate-parallax data-speed="-0.08">
+            <h3>Pulse Narrative</h3>
+            <p>AI-generated product narratives in realtime.</p>
+          </article>
+          <article class="showcase-item reveal" data-animate="reveal" data-delay="240" data-animate-parallax data-speed="0.06">
+            <h3>Helix Dashboard</h3>
+            <p>Predictive planning interface with adaptive visual cues.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section cta" id="contact">
+        <p class="kicker reveal" data-animate="reveal">Ready To Build</p>
+        <h2 class="reveal" data-animate="reveal" data-delay="120">Let your product move like it means it</h2>
+        <a class="btn btn-primary magnetic reveal" data-animate="reveal" data-delay="240" href="#top">Start the project</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>NEON FORGE AI STUDIO</p>
+      <p>Pure HTML, CSS, and JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
